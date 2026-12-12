@@ -1,0 +1,7 @@
+streamlit>=1.36
+pymupdf
+sentence-transformers
+chromadb
+openai
+python-dotenv
+pysqlite3-binary; sys_platform == "linux"
