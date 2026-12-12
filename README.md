@@ -22,11 +22,3 @@ Then run:
 ```
 streamlit run app.py
 ```
-
-## Deploy (Streamlit Community Cloud)
-Add `NVIDIA_API_KEY = "your_key_here"` under the app's Secrets setting.
-Never commit the `.env` file or your key.
-
-## Files
-- `app.py` – web interface
-- `rag_engine.py` – all AI logic (extraction, chunking, embeddings, retrieval, LLM calls)
